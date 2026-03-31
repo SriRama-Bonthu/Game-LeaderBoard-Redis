@@ -1,0 +1,23 @@
+{
+  "name": "game-leaderboard-redis",
+  "version": "1.0.0",
+  "description": "Redis-powered game leaderboard backend with atomic Lua operations and SSE updates.",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node src/server.js",
+    "test": "jest --runInBand"
+  },
+  "dependencies": {
+    "dotenv": "^16.5.0",
+    "express": "^4.21.2",
+    "redis": "^4.7.0",
+    "uuid": "^11.1.0"
+  },
+  "devDependencies": {
+    "jest": "^30.3.0",
+    "redis-memory-server": "^0.16.0",
+    "supertest": "^7.2.2"
+  }
+}
